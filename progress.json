@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-15T07:43:41.226Z",
+  "updatedAt": "2026-11-28T20:23:14+08:00",
   "statusEnum": [
     "Not started",
     "Seen in class",
@@ -998,6 +998,5 @@
       "lastTouched": null,
       "notes": ""
     }
-  },
-  "note": "Includes English A Lit and History banks added 15 Nov 2026 (all new rows Not started). Music remains deferred."
+  }
 }
