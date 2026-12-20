@@ -2,7 +2,7 @@
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-27",
   "timezone": "Asia/Hong_Kong",
-  "fetchedAt": "2026-11-15T16:35:05+08:00",
+  "fetchedAt": "2026-12-20T16:40:00+08:00",
   "sources": [
     "General Timetable (Google Calendar)",
     "Study calendar (SAT classes)"
@@ -11,7 +11,7 @@
     "Bhavan",
     "Dr OK"
   ],
-  "notes": "School periods collapsed per day. DRAFT study events and other transparent events ignored. SAT booked classes from the Study calendar (and Zuperscore on General Timetable) included as sat_class locks. Friday social 13:05–16:00 is a standing rule.",
+  "notes": "School periods collapsed per day. DRAFT study events and other transparent events ignored. SAT booked classes from the Study calendar (and Zuperscore on General Timetable) included as sat_class locks. Friday social 13:05–16:00 is a standing rule. No school lessons on General Timetable 21–25 Dec (winter break; lessons resume Mon 4 Jan 2027). Study calendar has no SAT classes this week.",
   "locks": [
     {
       "kind": "tutor",
@@ -54,11 +54,11 @@
     },
     {
       "kind": "tutor",
-      "id": "1fj25qa2gkhn6u1jgq89saah41_20261223T120000Z",
+      "id": "1fj25qa2gkhn6u1jgq89saah41_20261223T121500Z",
       "title": "Math Tutor",
       "date": "2026-12-23",
-      "start": "20:00",
-      "end": "21:00",
+      "start": "20:15",
+      "end": "21:15",
       "minutes": 60,
       "satTutor": false,
       "source": "General Timetable",
@@ -67,11 +67,11 @@
     },
     {
       "kind": "tutor",
-      "id": "1fj25qa2gkhn6u1jgq89saah41_20261224T120000Z",
+      "id": "1fj25qa2gkhn6u1jgq89saah41_20261224T121500Z",
       "title": "Math Tutor",
       "date": "2026-12-24",
-      "start": "20:00",
-      "end": "21:00",
+      "start": "20:15",
+      "end": "21:15",
       "minutes": 60,
       "satTutor": false,
       "source": "General Timetable",

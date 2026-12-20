@@ -1,0 +1,384 @@
+{
+  "weekStart": "2026-12-21",
+  "weekLabel": "Mon 21 Dec – Sun 27 Dec 2026",
+  "updatedAt": "2026-12-20T16:40:00+08:00",
+  "source": "Sunday due-revisit seed",
+  "timezone": "Asia/Hong_Kong",
+  "totals": {
+    "ib": 12.0,
+    "sat": 0,
+    "free": 18.75,
+    "light": 0
+  },
+  "counts": {
+    "ib": 16,
+    "sat": 0,
+    "free": 25,
+    "light": 0
+  },
+  "slotCount": 41,
+  "seededDueRevisits": 16,
+  "notes": "Phase B: seeded 16 coverage-subject due revisits (Maths AA, Physics, Spanish B, ToK, Thrive) into empty Free slots up to the 12h IB seed cap, reserving 3h for SAT. Due list from family-store progress saved 12 Dec 2026 09:55 HKT (revision 4; unchanged since last Sunday). English / History / Music not seeded. Family can adjust, then Save family plan / Send to calendar.",
+  "choices": [
+    {
+      "id": "mon-21-o0",
+      "day": "Monday 21 Dec",
+      "date": "2026-12-21",
+      "start": "06:00",
+      "end": "06:45",
+      "kind": "ib",
+      "subject": "Physics",
+      "topic": "A.1 Kinematics (SL)"
+    },
+    {
+      "id": "mon-21-o1",
+      "day": "Monday 21 Dec",
+      "date": "2026-12-21",
+      "start": "16:30",
+      "end": "17:15",
+      "kind": "ib",
+      "subject": "Physics",
+      "topic": "A.2 Forces and momentum (SL)"
+    },
+    {
+      "id": "mon-21-o2",
+      "day": "Monday 21 Dec",
+      "date": "2026-12-21",
+      "start": "17:35",
+      "end": "18:20",
+      "kind": "ib",
+      "subject": "Spanish B",
+      "topic": "Theme — Identities (optional: lifestyles; health and well-being; beliefs and values; subcultures; language and identity)"
+    },
+    {
+      "id": "mon-21-o3",
+      "day": "Monday 21 Dec",
+      "date": "2026-12-21",
+      "start": "18:40",
+      "end": "19:25",
+      "kind": "ib",
+      "subject": "Spanish B",
+      "topic": "Assessment SL — Paper 1 writing (25%)"
+    },
+    {
+      "id": "tue-22-o0",
+      "day": "Tuesday 22 Dec",
+      "date": "2026-12-22",
+      "start": "06:00",
+      "end": "06:45",
+      "kind": "ib",
+      "subject": "Spanish B",
+      "topic": "Theme — Experiences (optional: leisure activities; holidays and travel; life stories; rites of passage; customs and traditions; migration)"
+    },
+    {
+      "id": "tue-22-o1",
+      "day": "Tuesday 22 Dec",
+      "date": "2026-12-22",
+      "start": "16:30",
+      "end": "17:15",
+      "kind": "ib",
+      "subject": "ToK",
+      "topic": "Core theme — Knowledge and the knower"
+    },
+    {
+      "id": "tue-22-o2",
+      "day": "Tuesday 22 Dec",
+      "date": "2026-12-22",
+      "start": "17:35",
+      "end": "18:20",
+      "kind": "ib",
+      "subject": "ToK",
+      "topic": "Optional theme (menu) — Knowledge and technology — NOT confirmed as Island’s choice"
+    },
+    {
+      "id": "tue-22-o3",
+      "day": "Tuesday 22 Dec",
+      "date": "2026-12-22",
+      "start": "18:40",
+      "end": "19:25",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "AHL 1.10 — Counting principles; binomial theorem (fractional/negative indices)"
+    },
+    {
+      "id": "wed-23-o0",
+      "day": "Wednesday 23 Dec",
+      "date": "2026-12-23",
+      "start": "06:00",
+      "end": "06:45",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "AHL 1.12 — Complex numbers; the complex plane"
+    },
+    {
+      "id": "wed-23-o1",
+      "day": "Wednesday 23 Dec",
+      "date": "2026-12-23",
+      "start": "16:30",
+      "end": "17:15",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "AHL 1.13 — Modulus–argument (polar) form"
+    },
+    {
+      "id": "thu-24-o0",
+      "day": "Thursday 24 Dec",
+      "date": "2026-12-24",
+      "start": "06:00",
+      "end": "06:45",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "AHL 1.14 — Complex conjugate roots; De Moivre’s theorem"
+    },
+    {
+      "id": "thu-24-o1",
+      "day": "Thursday 24 Dec",
+      "date": "2026-12-24",
+      "start": "16:30",
+      "end": "17:15",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "AHL 1.16 — Systems of linear equations (≤3); matrices / row reduction"
+    },
+    {
+      "id": "thu-24-o2",
+      "day": "Thursday 24 Dec",
+      "date": "2026-12-24",
+      "start": "17:35",
+      "end": "18:20",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "AHL 1.15 — Proof by induction; proof by contradiction"
+    },
+    {
+      "id": "thu-24-o3",
+      "day": "Thursday 24 Dec",
+      "date": "2026-12-24",
+      "start": "18:40",
+      "end": "19:25",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "AHL 2.12 — Polynomial functions; factor and remainder theorems"
+    },
+    {
+      "id": "fri-25-o0",
+      "day": "Friday 25 Dec",
+      "date": "2026-12-25",
+      "start": "06:00",
+      "end": "06:45",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "SL 2.3 — The graph of a function y = f(x)"
+    },
+    {
+      "id": "fri-25-o1",
+      "day": "Friday 25 Dec",
+      "date": "2026-12-25",
+      "start": "16:30",
+      "end": "17:15",
+      "kind": "ib",
+      "subject": "Maths AA",
+      "topic": "SL 1.1 — Operations with numbers in form a × 10^k"
+    },
+    {
+      "id": "fri-25-o2",
+      "day": "Friday 25 Dec",
+      "date": "2026-12-25",
+      "start": "17:35",
+      "end": "18:20",
+      "kind": "free"
+    },
+    {
+      "id": "fri-25-o3",
+      "day": "Friday 25 Dec",
+      "date": "2026-12-25",
+      "start": "18:40",
+      "end": "19:25",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o0",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "06:00",
+      "end": "06:45",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o1",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "09:45",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o2",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "11:45",
+      "end": "12:30",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o3",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "13:45",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o4",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "14:10",
+      "end": "14:55",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o5",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "15:20",
+      "end": "16:05",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o6",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "16:30",
+      "end": "17:15",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o7",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "17:35",
+      "end": "18:20",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o8",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "18:40",
+      "end": "19:25",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o9",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "20:10",
+      "end": "20:55",
+      "kind": "free"
+    },
+    {
+      "id": "sat-26-o10",
+      "day": "Saturday 26 Dec",
+      "date": "2026-12-26",
+      "start": "21:15",
+      "end": "22:00",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o0",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "06:00",
+      "end": "06:45",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o1",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "09:00",
+      "end": "09:45",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o2",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "10:00",
+      "end": "10:45",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o3",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "11:45",
+      "end": "12:30",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o4",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "13:00",
+      "end": "13:45",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o5",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "14:10",
+      "end": "14:55",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o6",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "15:20",
+      "end": "16:05",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o7",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "16:30",
+      "end": "17:15",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o8",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "17:35",
+      "end": "18:20",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o9",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "18:40",
+      "end": "19:25",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o10",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "20:10",
+      "end": "20:55",
+      "kind": "free"
+    },
+    {
+      "id": "sun-27-o11",
+      "day": "Sunday 27 Dec",
+      "date": "2026-12-27",
+      "start": "21:15",
+      "end": "22:00",
+      "kind": "free"
+    }
+  ]
+}
